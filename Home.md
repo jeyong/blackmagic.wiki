@@ -37,7 +37,7 @@ Black Magic Probe는 임베디드 마이크로프로세서를 위한 디버깅 �
 ## 구매하기:
  * 한국: [subak.io](https://subak.io/?page_id=1415) Black Magic Probe V2.1 (최신)
 
-Black Magic Probe 소프트웨어가 계속 개발될 수 있도록 공식 하드웨어를 구매해 주세요. 감사합니다! :)
+Black Magic Probe 정품 하드웨어를 구입해 주시면 일부 금액은 소프트웨어가 계속 개발될 수 있도록 지원됩니다. 감사합니다! :)
 
 ## Contact:
 * 질문이나 제안이 있는 경우 [![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/blacksphere/blackmagic?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)에 가입하세요.
